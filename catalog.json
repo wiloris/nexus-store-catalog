@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "system",
+      "title": {
+        "en": "System & Base",
+        "ru": "База и система",
+        "es": "Sistema y base"
+      }
+    },
+    {
+      "id": "web-notes",
+      "title": {
+        "en": "Web, Reading & Notes",
+        "ru": "Интернет, чтение и заметки",
+        "es": "Web, lectura y notas"
+      }
+    },
+    {
+      "id": "media",
+      "title": {
+        "en": "Media",
+        "ru": "Медиа",
+        "es": "Multimedia"
+      }
+    },
+    {
+      "id": "utilities",
+      "title": {
+        "en": "Everyday Utilities",
+        "ru": "Полезные утилиты",
+        "es": "Utilidades diarias"
+      }
+    },
+    {
+      "id": "comms",
+      "title": {
+        "en": "Messaging",
+        "ru": "Общение",
+        "es": "Mensajería"
+      }
+    },
+    {
+      "id": "ai-agents",
+      "title": {
+        "en": "AI & Agents",
+        "ru": "ИИ и агенты",
+        "es": "IA y agentes"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "gnome-console",
+      "name": "Console",
+      "category": "system",
+      "installer": "apt",
+      "package": "gnome-console",
+      "bin": "kgx",
+      "terminal": false,
+      "icon": "org.gnome.Console",
+      "description": {
+        "en": "Clean adaptive terminal emulator by GNOME",
+        "ru": "Лёгкий и чистый мобильный терминал от GNOME",
+        "es": "Terminal móvil ligero y limpio de GNOME"
+      }
+    },
+    {
+      "id": "nautilus",
+      "name": "Files",
+      "category": "system",
+      "installer": "apt",
+      "package": "nautilus",
+      "bin": "nautilus",
+      "terminal": false,
+      "icon": "org.gnome.Nautilus",
+      "description": {
+        "en": "Adaptive file manager for GNOME",
+        "ru": "Штатный адаптивный файловый менеджер",
+        "es": "Gestor de archivos adaptativo de GNOME"
+      }
+    },
+    {
+      "id": "resources",
+      "name": "Resources",
+      "category": "system",
+      "installer": "apt",
+      "package": "resources",
+      "bin": "resources",
+      "terminal": false,
+      "icon": "net.nokyan.Resources",
+      "description": {
+        "en": "Adaptive system monitor for CPU, RAM, and disks",
+        "ru": "Адаптивный системный монитор (CPU, RAM, диски)",
+        "es": "Monitor del sistema adaptativo para CPU, RAM y discos"
+      },
+      "optional": true
+    },
+    {
+      "id": "gnome-control-center",
+      "name": "Settings",
+      "category": "system",
+      "installer": "apt",
+      "package": "gnome-control-center",
+      "bin": "gnome-control-center",
+      "terminal": false,
+      "icon": "org.gnome.Settings",
+      "description": {
+        "en": "System settings",
+        "ru": "Настройки системы",
+        "es": "Ajustes del sistema"
+      }
+    },
+    {
+      "id": "phosh-mobile-settings",
+      "name": "Phosh Mobile Settings",
+      "category": "system",
+      "installer": "apt",
+      "package": "phosh-mobile-settings",
+      "bin": "phosh-mobile-settings",
+      "terminal": false,
+      "icon": "mobi.phosh.MobileSettings",
+      "description": {
+        "en": "Mobile shell and Phosh settings",
+        "ru": "Настройки мобильной оболочки Phosh",
+        "es": "Ajustes del entorno móvil Phosh"
+      }
+    },
+    {
+      "id": "gnome-characters",
+      "name": "Characters",
+      "category": "system",
+      "installer": "apt",
+      "package": "gnome-characters",
+      "bin": "gnome-characters",
+      "terminal": false,
+      "icon": "org.gnome.Characters",
+      "description": {
+        "en": "Browse and copy emojis and special characters",
+        "ru": "Просмотр и копирование эмодзи и спецсимволов",
+        "es": "Explorar y copiar emojis y caracteres especiales"
+      }
+    },
+    {
+      "id": "secrets",
+      "name": "Secrets",
+      "category": "system",
+      "installer": "apt",
+      "package": "secrets",
+      "bin": "secrets",
+      "terminal": false,
+      "icon": "org.gnome.World.Secrets",
+      "description": {
+        "en": "KeePass-compatible password manager for GTK4/libadwaita",
+        "ru": "Менеджер паролей на базе KeePass (GTK4/libadwaita)",
+        "es": "Gestor de contraseñas compatible con KeePass"
+      }
+    },
+    {
+      "id": "epiphany",
+      "name": "Web",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "epiphany-browser",
+      "bin": "epiphany",
+      "terminal": false,
+      "icon": "org.gnome.Epiphany",
+      "description": {
+        "en": "Adaptive web browser by GNOME",
+        "ru": "Адаптивный браузер от GNOME",
+        "es": "Navegador web adaptativo de GNOME"
+      }
+    },
+    {
+      "id": "gnome-text-editor",
+      "name": "Text Editor",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "gnome-text-editor",
+      "bin": "gnome-text-editor",
+      "terminal": false,
+      "icon": "org.gnome.TextEditor",
+      "description": {
+        "en": "Simple tabbed text editor",
+        "ru": "Простой текстовый редактор с вкладками",
+        "es": "Editor de texto sencillo con pestañas"
+      }
+    },
+    {
+      "id": "papers",
+      "name": "Papers",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "papers",
+      "bin": "papers",
+      "terminal": false,
+      "icon": "org.gnome.Papers",
+      "description": {
+        "en": "Fast and modern PDF and document viewer",
+        "ru": "Лёгкий и современный просмотрщик PDF и документов",
+        "es": "Visor de PDF y documentos ligero y moderno"
+      }
+    },
+    {
+      "id": "apostrophe",
+      "name": "Apostrophe",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "apostrophe",
+      "bin": "apostrophe",
+      "terminal": false,
+      "icon": "org.gnome.gitlab.somas.Apostrophe",
+      "description": {
+        "en": "Minimalist Markdown editor",
+        "ru": "Минималистичный Markdown-редактор",
+        "es": "Editor Markdown minimalista"
+      }
+    },
+    {
+      "id": "iotas",
+      "name": "Iotas",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "iotas",
+      "bin": "iotas",
+      "terminal": false,
+      "icon": "org.gnome.World.Iotas",
+      "description": {
+        "en": "Simple mobile-friendly notes",
+        "ru": "Удобные простые заметки в мобильном стиле",
+        "es": "Notas sencillas adaptadas al móvil"
+      }
+    },
+    {
+      "id": "newsflash",
+      "name": "NewsFlash",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "newsflash",
+      "bin": "newsflash",
+      "terminal": false,
+      "icon": "io.gitlab.news_flash.NewsFlash",
+      "description": {
+        "en": "Adaptive RSS feed reader",
+        "ru": "Адаптивный RSS-ридер",
+        "es": "Lector RSS adaptativo"
+      },
+      "optional": true
+    },
+    {
+      "id": "tangram",
+      "name": "Tangram",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "tangram",
+      "bin": "tangram",
+      "terminal": false,
+      "icon": "re.sonny.Tangram",
+      "description": {
+        "en": "Run web apps in dedicated windows",
+        "ru": "Запускалка веб-приложений в отдельных окнах",
+        "es": "Ejecuta aplicaciones web en ventanas independientes"
+      },
+      "optional": true
+    },
+    {
+      "id": "komikku",
+      "name": "Komikku",
+      "category": "web-notes",
+      "installer": "apt",
+      "package": "komikku",
+      "bin": "komikku",
+      "terminal": false,
+      "icon": "info.febvre.Komikku",
+      "description": {
+        "en": "Comic and manga reader",
+        "ru": "Читалка комиксов и манги",
+        "es": "Lector de cómics y manga"
+      },
+      "optional": true
+    },
+    {
+      "id": "amberol",
+      "name": "Amberol",
+      "category": "media",
+      "installer": "apt",
+      "package": "amberol",
+      "bin": "amberol",
+      "terminal": false,
+      "icon": "io.bassi.Amberol",
+      "description": {
+        "en": "Lightweight local music player",
+        "ru": "Суперлёгкий музыкальный плеер для локальных файлов",
+        "es": "Reproductor de música local ligero"
+      }
+    },
+    {
+      "id": "showtime",
+      "name": "Showtime",
+      "category": "media",
+      "installer": "apt",
+      "package": "showtime",
+      "bin": "showtime",
+      "terminal": false,
+      "icon": "org.gnome.Showtime",
+      "description": {
+        "en": "Minimalist adaptive video player by GNOME",
+        "ru": "Минималистичный адаптивный видеоплеер от GNOME",
+        "es": "Reproductor de vídeo adaptativo y minimalista de GNOME"
+      }
+    },
+    {
+      "id": "loupe",
+      "name": "Loupe",
+      "category": "media",
+      "installer": "apt",
+      "package": "loupe",
+      "bin": "loupe",
+      "terminal": false,
+      "icon": "org.gnome.Loupe",
+      "description": {
+        "en": "Fast adaptive image viewer",
+        "ru": "Быстрый штатный просмотрщик изображений",
+        "es": "Visor de imágenes adaptativo y rápido"
+      }
+    },
+    {
+      "id": "decibels",
+      "name": "Decibels",
+      "category": "media",
+      "installer": "apt",
+      "package": "decibels",
+      "bin": "decibels",
+      "terminal": false,
+      "icon": "org.gnome.Decibels",
+      "description": {
+        "en": "Minimalist audio player for single files",
+        "ru": "Минималистичный аудиоплеер для одиночных файлов",
+        "es": "Reproductor de audio minimalista para archivos sueltos"
+      },
+      "optional": true
+    },
+    {
+      "id": "shortwave",
+      "name": "Shortwave",
+      "category": "media",
+      "installer": "apt",
+      "package": "shortwave",
+      "bin": "shortwave",
+      "terminal": false,
+      "icon": "de.haeckerfelix.Shortwave",
+      "description": {
+        "en": "Internet radio player with station search",
+        "ru": "Интернет-радио с удобным поиском станций",
+        "es": "Radio por internet con búsqueda de emisoras"
+      }
+    },
+    {
+      "id": "gnome-calculator",
+      "name": "Calculator",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "gnome-calculator",
+      "bin": "gnome-calculator",
+      "terminal": false,
+      "icon": "org.gnome.Calculator",
+      "description": {
+        "en": "Calculator",
+        "ru": "Калькулятор",
+        "es": "Calculadora"
+      }
+    },
+    {
+      "id": "gnome-clocks",
+      "name": "Clocks",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "gnome-clocks",
+      "bin": "gnome-clocks",
+      "terminal": false,
+      "icon": "org.gnome.clocks",
+      "description": {
+        "en": "World clocks, alarms, timers, and stopwatch",
+        "ru": "Часы, будильник, таймер и секундомер",
+        "es": "Relojes, alarmas, temporizadores y cronómetro"
+      }
+    },
+    {
+      "id": "gnome-calendar",
+      "name": "Calendar",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "gnome-calendar",
+      "bin": "gnome-calendar",
+      "terminal": false,
+      "icon": "org.gnome.Calendar",
+      "description": {
+        "en": "Calendar",
+        "ru": "Календарь",
+        "es": "Calendario"
+      }
+    },
+    {
+      "id": "gnome-weather",
+      "name": "Weather",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "gnome-weather",
+      "bin": "gnome-weather",
+      "terminal": false,
+      "icon": "org.gnome.Weather",
+      "description": {
+        "en": "Weather forecast",
+        "ru": "Погода",
+        "es": "El tiempo"
+      }
+    },
+    {
+      "id": "fragments",
+      "name": "Fragments",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "fragments",
+      "bin": "fragments",
+      "terminal": false,
+      "icon": "de.haeckerfelix.Fragments",
+      "description": {
+        "en": "Minimalist BitTorrent client",
+        "ru": "Минималистичный BitTorrent-клиент",
+        "es": "Cliente BitTorrent minimalista"
+      }
+    },
+    {
+      "id": "varia",
+      "name": "Varia",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "varia",
+      "bin": "io.github.giantpinkrobots.varia",
+      "terminal": false,
+      "icon": "io.github.giantpinkrobots.varia",
+      "description": {
+        "en": "Download manager for files, media, and torrents",
+        "ru": "Менеджер загрузок для файлов, медиа и торрентов",
+        "es": "Gestor de descargas para archivos, medios y torrents"
+      },
+      "optional": true
+    },
+    {
+      "id": "decoder",
+      "name": "Decoder",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "decoder",
+      "bin": "decoder",
+      "terminal": false,
+      "icon": "com.belmoussaoui.Decoder",
+      "description": {
+        "en": "QR code scanner and generator",
+        "ru": "Сканер и генератор QR-кодов",
+        "es": "Escáner y generador de códigos QR"
+      },
+      "optional": true
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "frog",
+      "bin": "frog",
+      "terminal": false,
+      "icon": "com.github.tenderowl.frog",
+      "description": {
+        "en": "Extract text (OCR) from images and screenshots",
+        "ru": "Извлечение текста (OCR) с картинок и скриншотов",
+        "es": "Extrae texto (OCR) de imágenes y capturas"
+      }
+    },
+    {
+      "id": "switcheroo",
+      "name": "Switcheroo",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "switcheroo",
+      "bin": "switcheroo",
+      "terminal": false,
+      "icon": "io.gitlab.adhami3310.Converter",
+      "description": {
+        "en": "Image format converter, resizer, and compressor",
+        "ru": "Быстрый конвертер картинок: форматы, сжатие, ресайз",
+        "es": "Conversor, redimensionador y compresor de imágenes"
+      },
+      "optional": true
+    },
+    {
+      "id": "obfuscate",
+      "name": "Obfuscate",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "obfuscate",
+      "bin": "obfuscate",
+      "terminal": false,
+      "icon": "com.belmoussaoui.Obfuscate",
+      "description": {
+        "en": "Redact or blur sensitive info in screenshots",
+        "ru": "Скрытие и размытие личных данных на скриншотах",
+        "es": "Oculta o difumina datos sensibles en capturas"
+      }
+    },
+    {
+      "id": "valuta",
+      "name": "Valuta",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "valuta",
+      "bin": "ir.imansalmani.Valuta",
+      "terminal": false,
+      "icon": "ir.imansalmani.Valuta",
+      "description": {
+        "en": "Simple currency converter",
+        "ru": "Простой конвертер валют",
+        "es": "Conversor de divisas sencillo"
+      },
+      "optional": true
+    },
+    {
+      "id": "binary",
+      "name": "Binary",
+      "category": "utilities",
+      "installer": "apt",
+      "package": "binary",
+      "bin": "net.mijndert.Binary",
+      "terminal": false,
+      "icon": "net.mijndert.Binary",
+      "description": {
+        "en": "Number base converter",
+        "ru": "Конвертер систем счисления",
+        "es": "Conversor de sistemas numéricos"
+      },
+      "optional": true
+    },
+    {
+      "id": "fractal",
+      "name": "Fractal",
+      "category": "comms",
+      "installer": "apt",
+      "package": "fractal",
+      "bin": "fractal",
+      "terminal": false,
+      "icon": "org.gnome.Fractal",
+      "description": {
+        "en": "Matrix messaging client",
+        "ru": "Клиент для Matrix",
+        "es": "Cliente de mensajería Matrix"
+      },
+      "optional": true
+    },
+    {
+      "id": "flare",
+      "name": "Flare",
+      "category": "comms",
+      "installer": "apt",
+      "package": "flare",
+      "bin": "flare",
+      "terminal": false,
+      "icon": "de.schmidhuberj.Flare",
+      "description": {
+        "en": "Signal client for GNOME",
+        "ru": "Клиент для Signal",
+        "es": "Cliente para Signal"
+      },
+      "optional": true
+    },
+    {
+      "id": "tuba",
+      "name": "Tuba",
+      "category": "comms",
+      "installer": "apt",
+      "package": "tuba",
+      "bin": "tuba",
+      "terminal": false,
+      "icon": "dev.geopjr.Tuba",
+      "description": {
+        "en": "Fediverse and Mastodon client",
+        "ru": "Клиент для Fediverse и Mastodon",
+        "es": "Cliente para Fediverse y Mastodon"
+      }
+    },
+    {
+      "id": "codex-cli",
+      "name": "Codex CLI",
+      "category": "ai-agents",
+      "installer": "npm",
+      "package": "@openai/codex",
+      "bin": "codex",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Autonomous terminal coding agent by OpenAI",
+        "ru": "Автономный терминальный агент OpenAI",
+        "es": "Agente autónomo de código en terminal de OpenAI"
+      }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "ai-agents",
+      "installer": "npm",
+      "package": "@anthropic-ai/claude-code",
+      "bin": "claude",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Terminal coding and system agent by Anthropic",
+        "ru": "CLI-агент для работы с кодом и системой",
+        "es": "Agente CLI de código y sistema de Anthropic"
+      }
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "category": "ai-agents",
+      "installer": "pipx",
+      "package": "aider-chat",
+      "bin": "aider",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Lightweight CLI pair programmer for code and Git",
+        "ru": "Лёгкий консольный ИИ-помощник для кода и Git",
+        "es": "Asistente CLI ligero para código y Git"
+      }
+    },
+    {
+      "id": "mods",
+      "name": "Mods",
+      "category": "ai-agents",
+      "installer": "go",
+      "package": "github.com/charmbracelet/mods@latest",
+      "bin": "mods",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Lightweight CLI utility for LLM prompts and pipelines",
+        "ru": "Ультралёгкая CLI-утилита для запросов к LLM и пайпов",
+        "es": "Utilidad CLI ligera para consultas LLM y tuberías"
+      }
+    },
+    {
+      "id": "tgpt",
+      "name": "tgpt",
+      "category": "ai-agents",
+      "installer": "go",
+      "package": "github.com/aandrew-me/tgpt/v2@latest",
+      "bin": "tgpt",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Lightweight terminal LLM client",
+        "ru": "Ультралёгкая CLI-утилита для работы с LLM из терминала",
+        "es": "Cliente LLM ligero en terminal"
+      }
+    },
+    {
+      "id": "shell-gpt",
+      "name": "ShellGPT",
+      "category": "ai-agents",
+      "installer": "pipx",
+      "package": "shell-gpt",
+      "bin": "sgpt",
+      "terminal": true,
+      "icon": "utilities-terminal",
+      "description": {
+        "en": "Lightweight CLI utility for LLM queries and pipelines",
+        "ru": "Ультралёгкая CLI-утилита для запросов к LLM и пайпов",
+        "es": "Utilidad CLI ligera para consultas LLM y tuberías"
+      }
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca",
+      "category": "ai-agents",
+      "installer": "apt",
+      "package": "alpaca",
+      "bin": "alpaca",
+      "terminal": false,
+      "icon": "com.jeffser.Alpaca",
+      "description": {
+        "en": "Adaptive GTK4/libadwaita AI client",
+        "ru": "Адаптивный GTK4/libadwaita ИИ-клиент",
+        "es": "Cliente de IA adaptativo en GTK4/libadwaita"
+      },
+      "optional": true
+    },
+    {
+      "id": "newelle",
+      "name": "Newelle",
+      "category": "ai-agents",
+      "installer": "apt",
+      "package": "newelle",
+      "bin": "newelle",
+      "terminal": false,
+      "icon": "io.github.qwersyk.Newelle",
+      "description": {
+        "en": "GTK4/libadwaita AI assistant",
+        "ru": "Адаптивный GTK4/libadwaita ИИ-ассистент",
+        "es": "Asistente de IA adaptativo en GTK4/libadwaita"
+      },
+      "optional": true
+    }
+  ]
+}
